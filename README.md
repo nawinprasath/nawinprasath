@@ -35,11 +35,17 @@ motto:       Learn. Build. Improve. Repeat.
 
 <h2 align="center">F O C U S</h2>
 
-```mermaid
-%%{init: {'theme':'dark'}}%%
-flowchart LR
-    A[Collect] --> B[Clean and Preprocess] --> C[Engineer Features] --> D[Train and Evaluate] --> E[Deliver Results]
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/01-COLLECT-0B3B8F?style=for-the-badge&labelColor=020617" alt="Step 1: Collect" />
+  &rarr;
+  <img src="https://img.shields.io/badge/02-CLEAN%20%26%20PREPROCESS-0B3B8F?style=for-the-badge&labelColor=020617" alt="Step 2: Clean and Preprocess" />
+  &rarr;
+  <img src="https://img.shields.io/badge/03-ENGINEER%20FEATURES-0B3B8F?style=for-the-badge&labelColor=020617" alt="Step 3: Engineer Features" />
+  &rarr;
+  <img src="https://img.shields.io/badge/04-TRAIN%20%26%20EVALUATE-0B3B8F?style=for-the-badge&labelColor=020617" alt="Step 4: Train and Evaluate" />
+  &rarr;
+  <img src="https://img.shields.io/badge/05-DELIVER-0B3B8F?style=for-the-badge&labelColor=020617" alt="Step 5: Deliver Results" />
+</p>
 
 <table>
   <tr>
