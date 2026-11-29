@@ -98,12 +98,12 @@ mindset:    Learn. Build. Improve. Repeat.
 
 <table>
   <tr>
-    <td width="33%" valign="top"><b>PHASE 01</b><br/>Advanced SQL</td>
+    <td width="33%" valign="top"><b>PHASE 01</b><br/>Genarative AI</td>
     <td width="33%" valign="top"><b>PHASE 02</b><br/>Data Engineering Fundamentals</td>
     <td width="33%" valign="top"><b>PHASE 03</b><br/>ETL Pipeline Development</td>
   </tr>
   <tr>
-    <td valign="top"><b>PHASE 04</b><br/>Big Data Technologies</td>
+    <td valign="top"><b>PHASE 04</b><br/>Deep Learning</td>
     <td valign="top"><b>PHASE 05</b><br/>Data Warehousing</td>
     <td valign="top"><b>PHASE 06</b><br/>Cloud Data Engineering</td>
   </tr>
@@ -124,8 +124,8 @@ mindset:    Learn. Build. Improve. Repeat.
   <img src="https://img.shields.io/badge/MySQL-27273F?style=flat-square" alt="MySQL" />
   <img src="https://img.shields.io/badge/Matplotlib-27273F?style=flat-square" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/Seaborn-27273F?style=flat-square" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/Deep_Learning-27273F?style=flat-square" alt="Deep Learning" />
-  <img src="https://img.shields.io/badge/Generative_AI-27273F?style=flat-square" alt="Generative AI" />
+#  <img src="https://img.shields.io/badge/Deep_Learning-27273F?style=flat-square" alt="Deep Learning" />
+#  <img src="https://img.shields.io/badge/Generative_AI-27273F?style=flat-square" alt="Generative AI" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,100:2563EB&height=2" width="100%" alt="" />
