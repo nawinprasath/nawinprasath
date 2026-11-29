@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B3B8F,100:06B6D4&height=210&section=header&text=Nawin%20Prasath%20S&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Data%20Engineer&descSize=18&descColor=A5F3FC&descAlignY=58&animation=fadeIn" width="100%" alt="Nawin Prasath S, Aspiring Data Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B3B8F,100:06B6D4&height=210&section=header&text=Nawin%20Prasath%20S&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Data%20Engineer&descSize=18&descColor=A5F3FC&descAlignY=58&animation=fadeIn" width="100%" alt="Nawin Prasath S, Aspiring Data Engineer/ AI & ML Engineer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=800&height=40&lines=Aspiring+Data+Engineer;Python+%7C+SQL+%7C+Pandas+%7C+Scikit-Learn;B.Tech+AI+%26+Data+Science+%7C+Class+of+2027;Learn.+Build.+Improve.+Repeat." alt="Animated headline: Aspiring Data Engineer, Python, SQL, Pandas, Scikit-Learn, B.Tech AI and Data Science, Class of 2027" />
 
