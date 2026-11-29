@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080812,40:2563EB,100:8B5CF6&height=240&section=header&text=Nawin%20Prasath%20S&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=Aspiring%20Data%20Engineer%20-%20AI%20and%20Data%20Science&descSize=18&descAlignY=58" width="100%" alt="Nawin Prasath S, Aspiring Data Engineer, AI and ML Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080812,40:2563EB,100:8B5CF6&height=240&section=header&text=Nawin%20Prasath%20S&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=Aspiring%20Data%20Engineer%20-%20AI%20and%20ML%20Engineer&descSize=18&descAlignY=58" width="100%" alt="Nawin Prasath S, Aspiring Data Engineer and AI and ML Engineer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=860&height=40&lines=Data+Engineer+%7C+AI+%26+Data+Science;Python+%7C+SQL+%7C+Pandas+%7C+Scikit-Learn;Engineering+Data.+Building+Intelligence.+Creating+Impact." alt="Animated headline: Data Engineer, AI and ML Engineer Science. Engineering Data. Building Intelligence. Creating Impact." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=860&height=40&lines=Data+Engineer+%7C+AI+%26+ML+Engineer;Python+%7C+SQL+%7C+Pandas+%7C+Scikit-Learn;Engineering+Data.+Building+Intelligence.+Creating+Impact." alt="Animated headline: Data Engineer, AI and ML Engineer. Engineering Data. Building Intelligence. Creating Impact." />
 
 <p>Final-year B.Tech student turning raw data into reliable systems and intelligent solutions.</p>
 
@@ -18,14 +18,14 @@
 
 I'm a final-year B.Tech student in Artificial Intelligence and Data Science from Tamil Nadu, India, building a career in **Data Engineering** with a strong interest in **AI and Machine Learning**.
 
-I work with Python, SQL, Pandas and Scikit-Learn, Deep Learning,Machine Learning  and I enjoy the part of data work that happens before a model: collecting, cleaning and shaping raw data into something reliable. I want to build data pipelines and intelligent systems, and I keep learning by building projects and earning certifications.
+I work with Python, SQL, Pandas and Scikit-Learn, and I enjoy the part of data work that happens before a model: collecting, cleaning and shaping raw data into something reliable. I want to build data pipelines and intelligent systems, and I keep learning by building projects and earning certifications.
 
 ```bash
 $ whoami
 nawin-prasath-s
 
 $ cat profile.yml
-role:       Aspiring Data Engineer | AI & Data Science
+role:       Aspiring Data Engineer | AI & ML Engineer
 degree:     B.Tech Artificial Intelligence & Data Science
 college:    St. Joseph's College of Engineering and Technology, Thanjavur
 graduating: 2027
@@ -98,12 +98,12 @@ mindset:    Learn. Build. Improve. Repeat.
 
 <table>
   <tr>
-    <td width="33%" valign="top"><b>PHASE 01</b><br/>Genarative AI</td>
+    <td width="33%" valign="top"><b>PHASE 01</b><br/>Advanced SQL</td>
     <td width="33%" valign="top"><b>PHASE 02</b><br/>Data Engineering Fundamentals</td>
     <td width="33%" valign="top"><b>PHASE 03</b><br/>ETL Pipeline Development</td>
   </tr>
   <tr>
-    <td valign="top"><b>PHASE 04</b><br/>Deep Learning</td>
+    <td valign="top"><b>PHASE 04</b><br/>Big Data Technologies</td>
     <td valign="top"><b>PHASE 05</b><br/>Data Warehousing</td>
     <td valign="top"><b>PHASE 06</b><br/>Cloud Data Engineering</td>
   </tr>
@@ -124,6 +124,8 @@ mindset:    Learn. Build. Improve. Repeat.
   <img src="https://img.shields.io/badge/MySQL-27273F?style=flat-square" alt="MySQL" />
   <img src="https://img.shields.io/badge/Matplotlib-27273F?style=flat-square" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/Seaborn-27273F?style=flat-square" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/Deep_Learning-27273F?style=flat-square" alt="Deep Learning" />
+  <img src="https://img.shields.io/badge/Generative_AI-27273F?style=flat-square" alt="Generative AI" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,100:2563EB&height=2" width="100%" alt="" />
