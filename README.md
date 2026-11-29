@@ -1,172 +1,238 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B3B8F,100:06B6D4&height=210&section=header&text=Nawin%20Prasath%20S&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Data%20Engineer&descSize=18&descColor=A5F3FC&descAlignY=58&animation=fadeIn" width="100%" alt="Nawin Prasath S, Aspiring Data Engineer" />
 
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=B.Tech+AI+%26+Data+Science+Student;Machine+Learning+%7C+Python+%7C+Generative+AI;Building+AI-Powered+Solutions;Always+Learning%2C+Always+Building" alt="Typing SVG" />
-
-<img src="https://komarev.com/ghpvc/?username=nawinprasath&label=Profile%20Views&color=70a5fd&style=flat-square" alt="profile views"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=800&height=40&lines=Aspiring+Data+Engineer;Python+%7C+SQL+%7C+Pandas+%7C+Scikit-Learn;B.Tech+AI+%26+Data+Science+%7C+Class+of+2027;Learn.+Build.+Improve.+Repeat." alt="Animated headline: Aspiring Data Engineer, Python, SQL, Pandas, Scikit-Learn, B.Tech AI and Data Science, Class of 2027" />
 
 </div>
 
-<br/>
+---
 
-## 💻 About Me
+<h2 align="center">About</h2>
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+I'm a final-year B.Tech student in Artificial Intelligence and Data Science from Tamil Nadu, India, aiming for an entry-level **Data Engineer** role.
 
-```python
-class NawinPrasath:
-    def __init__(self):
-        self.name = "Nawin Prasath S"
-        self.location = "Thanjavur, Tamil Nadu, India"
-        self.degree = "B.Tech - Artificial Intelligence & Data Science"
-        self.stack = {
-            "languages": ["Python", "HTML", "CSS"],
-            "ai_ds": ["Machine Learning", "Deep Learning", "Generative AI"],
-            "tools": ["GitHub", "VS Code", "Jupyter Notebook"]
-        }
-        self.currently_learning = [
-            "Advanced Deep Learning",
-            "Generative AI Applications",
-            "Big Data Fundamentals"
-        ]
-        self.fun_fact = "I turn phishing URLs into training data 🎣📊"
+I like the part of data work that happens before the model: collecting, cleaning and shaping raw data into something reliable. My projects so far cover data preprocessing, feature engineering and machine learning, and I am now building toward data pipelines and big data tooling.
 
-    def motto(self):
-        return "Learn. Build. Improve. Repeat."
-
-me = NawinPrasath()
-print(me.motto())
+```yaml
+name:        Nawin Prasath S
+focus:       Data Engineering
+degree:      B.Tech Artificial Intelligence & Data Science
+institution: St. Joseph's College of Engineering and Technology, Thanjavur
+graduating:  2027
+location:    Tamil Nadu, India
+languages:   Tamil (native), English (professional working proficiency)
+motto:       Learn. Build. Improve. Repeat.
 ```
 
-<br clear="right"/>
+---
 
-## 🛠️ Tech Stack
+<h2 align="center">Data Engineering Focus</h2>
 
-**Languages**
-<p> 
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-</p>
+Data engineering is the direction I am building my career around. The workflow below is how I approach the projects listed further down.
 
-**AI & Data Science**
-<p>
-  <img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-412991?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-</p>
-
-**Tools**
-<p>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-</p>
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <a href="https://github.com/nawinprasath">
-    
-  </a>
-  <a href="https://github.com/nawinprasath"></a>
-</div>
-
-<div align="center">
-  
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nawinprasath&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%"/>
-</div>
-
-<div align="center">
-
-
-<br/>
-
-## 💼 Learning & Activities
-
-<details>
-<summary><b>🎓 Academic Learning & Activities — B.Tech AI & Data Science | St.Joseph's College of Engineering and Technology, Thanjavur</b></summary>
-<br/>
-
-> `Machine Learning` `Python` `Generative AI` `Problem Solving`
-
-- Explored Machine Learning concepts and their real-world applications
-- Practiced Python programming and algorithmic problem-solving
-- Learned the basics of Generative AI tools and workflows
-- Built hands-on projects to strengthen practical AI/ML skills
-
-</details>
-
-<br/>
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| Project | Stack | Highlights |
-|---|---|---|
-| **[AI-Based Phishing URL Detection](https://github.com/nawinprasath)** | Python, Pandas, Scikit-Learn | Built an ML model to classify phishing vs. legitimate URLs using URL-based features; handled data preprocessing, feature engineering & model training with accurate classification results |
-| **[Simple Chatbot (Mini Project)](https://github.com/nawinprasath)** | Python, Rule-Based NLP | Designed a rule-based chatbot with predefined conversational flows for user interaction, deepening understanding of chatbot development fundamentals |
-
-</div>
-
-<br/>
-
-## 🏆 Achievements
-
-<div align="center">
-
-| 🏅 | Achievement | Details |
-|---|---|---|
-| 🤖 | IBM – Artificial Intelligence Fundamentals | Certification in core AI concepts |
-| 📊 | Infosys Springboard – Big Data 101 & 301 | Two-level Big Data certification track |
-| ✨ | Generative AI Certification | Issued by Kodacy |
-| 🧠 | Artificial Intelligence MasterClass | Issued by NoviTech |
-| 📈 | From Raw Data to Dynamic Dashboards in Excel | Issued by NoviTech |
-
-</div>
-
-<br/>
-
-## 🎓 Education
-
-<div align="center">
-
-| Degree | Institution | Year | Score |
-|---|---|---|---|
-| B.Tech – Artificial Intelligence & Data Science | St. Joseph's College of Engineering and Technology, Thanjavur | — | CGPA: 7.77 |
-| Higher Secondary Education (HSC) | Government Higher Secondary School, Kattumavadi | — | 74.33% |
-
-</div>
-
-### 📚 Currently Learning
-
-```text
-🧱 Deep Learning       → Neural Networks, CNNs, Model Optimization
-🧠 Generative AI       → LLMs, Prompt Engineering, AI Applications
-📊 Big Data            → Data Pipelines, Dashboards, Analytics
+```mermaid
+%%{init: {'theme':'dark'}}%%
+flowchart LR
+    A[Collect] --> B[Clean and Preprocess] --> C[Transform and Engineer Features] --> D[Analyze or Model] --> E[Deliver Results]
 ```
 
-### 🌐 Languages
+<table>
+  <tr>
+    <td width="33%" valign="top"><b>Data Preparation</b><br/>Cleaning, preprocessing and feature engineering with Python and Pandas.</td>
+    <td width="33%" valign="top"><b>Querying and Analysis</b><br/>SQL, Pandas, NumPy and Excel for exploring and summarising data.</td>
+    <td width="33%" valign="top"><b>Big Data Foundations</b><br/>Infosys Springboard Big Data 101 and 301, with pipelines as my next focus.</td>
+  </tr>
+</table>
 
-`Tamil (Native)` &nbsp;|&nbsp; `English (Professional Working Proficiency)`
+---
 
-<br/>
+<h2 align="center">Technical Skills</h2>
 
-## 📫 Connect with Me
+<table>
+  <tr>
+    <td width="30%"><b>Programming Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-0E2A47?style=flat-square" alt="Python" />
+      <img src="https://img.shields.io/badge/SQL-0E2A47?style=flat-square" alt="SQL" />
+      <img src="https://img.shields.io/badge/HTML-0E2A47?style=flat-square" alt="HTML" />
+      <img src="https://img.shields.io/badge/CSS-0E2A47?style=flat-square" alt="CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data Engineering</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Data_Preprocessing-0E2A47?style=flat-square" alt="Data Preprocessing" />
+      <img src="https://img.shields.io/badge/Feature_Engineering-0E2A47?style=flat-square" alt="Feature Engineering" />
+      <img src="https://img.shields.io/badge/Big_Data_Fundamentals-0E2A47?style=flat-square" alt="Big Data Fundamentals" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/SQL-0E2A47?style=flat-square" alt="SQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data Analysis</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Pandas-0E2A47?style=flat-square" alt="Pandas" />
+      <img src="https://img.shields.io/badge/NumPy-0E2A47?style=flat-square" alt="NumPy" />
+      <img src="https://img.shields.io/badge/Excel-0E2A47?style=flat-square" alt="Excel" />
+      <img src="https://img.shields.io/badge/Jupyter-0E2A47?style=flat-square" alt="Jupyter" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>AI and Machine Learning</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Machine_Learning-0E2A47?style=flat-square" alt="Machine Learning" />
+      <img src="https://img.shields.io/badge/Scikit--Learn-0E2A47?style=flat-square" alt="Scikit-Learn" />
+      <img src="https://img.shields.io/badge/spaCy-0E2A47?style=flat-square" alt="spaCy" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools and Platforms</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-0E2A47?style=flat-square" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-0E2A47?style=flat-square" alt="GitHub" />
+      <img src="https://img.shields.io/badge/Flask-0E2A47?style=flat-square" alt="Flask" />
+      <img src="https://img.shields.io/badge/VS_Code-0E2A47?style=flat-square" alt="VS Code" />
+    </td>
+  </tr>
+</table>
+
+---
+
+<h2 align="center">Currently Learning</h2>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><b>Deep Learning</b><br/>Neural Networks, CNNs and model optimization.</td>
+    <td width="33%" valign="top"><b>Generative AI</b><br/>LLMs, prompt engineering and AI applications.</td>
+    <td width="33%" valign="top"><b>Big Data</b><br/>Data pipelines, dashboards and analytics.</td>
+  </tr>
+</table>
+
+---
+
+<h2 align="center">Featured Projects</h2>
+
+<table>
+  <tr>
+    <td valign="top">
+      <h3>PhishGuard: AI-Based Phishing URL Detection</h3>
+      <p>A machine learning model that classifies URLs as phishing or legitimate using URL-based features. Covers data preprocessing, feature engineering and model training, with accurate classification results.</p>
+      <p><img src="https://img.shields.io/badge/Python-0B3B8F?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/Pandas-0B3B8F?style=flat-square" alt="Pandas" /> <img src="https://img.shields.io/badge/Scikit--Learn-0B3B8F?style=flat-square" alt="Scikit-Learn" /> <img src="https://img.shields.io/badge/Flask-0B3B8F?style=flat-square" alt="Flask" /></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>ResuMatch AI</h3>
+      <p>A resume parsing and matching project that extracts information from resumes and compares it against requirements.</p>
+      <p><img src="https://img.shields.io/badge/Resume_Parsing-0B3B8F?style=flat-square" alt="Resume Parsing" /> <img src="https://img.shields.io/badge/Matching-0B3B8F?style=flat-square" alt="Matching" /></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>Simple Chatbot (Mini Project)</h3>
+      <p>A rule-based chatbot with predefined conversational flows for user interaction, built to understand the fundamentals of chatbot development.</p>
+      <p><img src="https://img.shields.io/badge/Python-0B3B8F?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/Rule--Based_NLP-0B3B8F?style=flat-square" alt="Rule-Based NLP" /></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+<h2 align="center">GitHub Statistics</h2>
 
 <p align="center">
-  <a href="mailto:nawinprasath2023@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/nawin-prasath-s"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/nawinprasath"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
+  <img src="https://github-readme-stats.vercel.app/api?username=nawinprasath&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=3B82F6&text_color=C9D1D9&ring_color=22D3EE&border_radius=10" width="49%" alt="GitHub statistics for nawinprasath" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nawinprasath&layout=compact&langs_count=6&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=C9D1D9&border_radius=10" width="49%" alt="Most used languages on GitHub for nawinprasath" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+<h3 align="center">Contribution Graph</h3>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nawinprasath&bg_color=0B1220&color=22D3EE&line=3B82F6&point=FFFFFF&area=true&area_color=3B82F6&hide_border=true" width="100%" alt="Contribution activity graph for nawinprasath" />
+</p>
+
+<h3 align="center">Streak</h3>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nawinprasath&theme=dark&hide_border=true&background=0B1220&ring=22D3EE&fire=3B82F6&currStreakLabel=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&border_radius=10" width="100%" alt="GitHub contribution streak for nawinprasath" />
+</p>
+
+---
+
+<h2 align="center">Certifications</h2>
+
+<table>
+  <tr>
+    <th align="left">Certification</th>
+    <th align="left">Issued by</th>
+  </tr>
+  <tr>
+    <td>Artificial Intelligence Fundamentals</td>
+    <td>IBM</td>
+  </tr>
+  <tr>
+    <td>Big Data 101 and 301</td>
+    <td>Infosys Springboard</td>
+  </tr>
+  <tr>
+    <td>Generative AI</td>
+    <td>Kodacy</td>
+  </tr>
+  <tr>
+    <td>Artificial Intelligence MasterClass</td>
+    <td>NoviTech</td>
+  </tr>
+  <tr>
+    <td>From Raw Data to Dynamic Dashboards in Excel</td>
+    <td>NoviTech</td>
+  </tr>
+</table>
+
+---
+
+<h2 align="center">Education</h2>
+
+<table>
+  <tr>
+    <th align="left">Qualification</th>
+    <th align="left">Institution</th>
+    <th align="left">Score</th>
+  </tr>
+  <tr>
+    <td>B.Tech, Artificial Intelligence and Data Science (graduating 2027)</td>
+    <td>St. Joseph's College of Engineering and Technology, Thanjavur</td>
+    <td>CGPA 7.77</td>
+  </tr>
+  <tr>
+    <td>Higher Secondary Education (HSC)</td>
+    <td>Government Higher Secondary School, Kattumavadi</td>
+    <td>74.33%</td>
+  </tr>
+</table>
+
+---
+
+<h2 align="center">Contact</h2>
+
+<p align="center">
+  <a href="mailto:nawinprasath2023@gmail.com"><img src="https://img.shields.io/badge/Email-nawinprasath2023%40gmail.com-0B3B8F?style=for-the-badge" alt="Email nawinprasath2023@gmail.com" /></a>
+  <a href="https://linkedin.com/in/nawin-prasath-s"><img src="https://img.shields.io/badge/LinkedIn-nawin--prasath--s-0B3B8F?style=for-the-badge" alt="LinkedIn profile of Nawin Prasath S" /></a>
+  <a href="https://github.com/nawinprasath"><img src="https://img.shields.io/badge/GitHub-nawinprasath-0B3B8F?style=for-the-badge" alt="GitHub profile nawinprasath" /></a>
+</p>
+
+<p align="center">Open to entry-level Data Engineer opportunities.</p>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1500&color=22D3EE&center=true&vCenter=true&width=500&height=30&lines=Learn.;Build.;Improve.;Repeat." alt="Learn. Build. Improve. Repeat." />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:0B3B8F,100:020617&height=120&section=footer&animation=twinkling" width="100%" alt="" />
+
+<img src="https://komarev.com/ghpvc/?username=nawinprasath&label=Profile%20Views&color=0B3B8F&style=flat-square" alt="Profile views counter" />
+
+</div>
