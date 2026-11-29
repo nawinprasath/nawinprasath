@@ -124,8 +124,6 @@ mindset:    Learn. Build. Improve. Repeat.
   <img src="https://img.shields.io/badge/MySQL-27273F?style=flat-square" alt="MySQL" />
   <img src="https://img.shields.io/badge/Matplotlib-27273F?style=flat-square" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/Seaborn-27273F?style=flat-square" alt="Seaborn" />
-#  <img src="https://img.shields.io/badge/Deep_Learning-27273F?style=flat-square" alt="Deep Learning" />
-#  <img src="https://img.shields.io/badge/Generative_AI-27273F?style=flat-square" alt="Generative AI" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,100:2563EB&height=2" width="100%" alt="" />
