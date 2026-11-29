@@ -33,7 +33,7 @@ motto:       Learn. Build. Improve. Repeat.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,100:0B3B8F&height=2" width="100%" alt="" />
 
-<h2 align="center">C A R E E R &nbsp; F O C U S</h2>
+<h2 align="center">F O C U S</h2>
 
 ```mermaid
 %%{init: {'theme':'dark'}}%%
@@ -56,7 +56,7 @@ flowchart LR
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,100:0B3B8F&height=2" width="100%" alt="" />
 
-<h2 align="center">T E C H N I C A L &nbsp; S K I L L S</h2>
+<h2 align="center">S K I L L S</h2>
 
 <table>
   <tr>
@@ -112,7 +112,7 @@ flowchart LR
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,100:0B3B8F&height=2" width="100%" alt="" />
 
-<h2 align="center">C U R R E N T L Y &nbsp; L E A R N I N G</h2>
+<h2 align="center">L E A R N I N G</h2>
 
 <table>
   <tr>
@@ -124,7 +124,7 @@ flowchart LR
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,100:0B3B8F&height=2" width="100%" alt="" />
 
-<h2 align="center">F E A T U R E D &nbsp; P R O J E C T S</h2>
+<h2 align="center">P R O J E C T S</h2>
 
 <table>
   <tr>
@@ -155,7 +155,7 @@ flowchart LR
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,100:0B3B8F&height=2" width="100%" alt="" />
 
-<h2 align="center">G I T H U B &nbsp; S T A T I S T I C S</h2>
+<h2 align="center">S T A T S</h2>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nawinprasath&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=3B82F6&text_color=C9D1D9&ring_color=22D3EE&border_radius=10" width="49%" alt="GitHub statistics for nawinprasath" />
@@ -165,90 +165,13 @@ flowchart LR
 <h3 align="center">Contribution Graph</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nawinprasath&bg_color=0B1220&color=22D3EE&line=3B82F6&point=FFFFFF&area=true&area_color=3B82F6&hide_border=true" width="100%" alt="Contribution activity graph for nawinprasath" />
+  <img src="https://ghchart.rshah.org/22D3EE/nawinprasath" width="100%" alt="Contribution graph for nawinprasath" />
 </p>
 
 <h3 align="center">Streak</h3>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=nawinprasath&theme=dark&hide_border=true&background=0B1220&ring=22D3EE&fire=3B82F6&currStreakLabel=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&border_radius=10" width="100%" alt="GitHub contribution streak for nawinprasath" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,100:0B3B8F&height=2" width="100%" alt="" />
-
-<h2 align="center">C E R T I F I C A T I O N S</h2>
-
-<table>
-  <tr>
-    <th align="left">Certification</th>
-    <th align="left">Issued by</th>
-  </tr>
-  <tr>
-    <td>Artificial Intelligence Fundamentals</td>
-    <td>IBM</td>
-  </tr>
-  <tr>
-    <td>Big Data 101 and 301</td>
-    <td>Infosys Springboard</td>
-  </tr>
-  <tr>
-    <td>Generative AI</td>
-    <td>Kodacy</td>
-  </tr>
-  <tr>
-    <td>Artificial Intelligence MasterClass</td>
-    <td>NoviTech</td>
-  </tr>
-  <tr>
-    <td>From Raw Data to Dynamic Dashboards in Excel</td>
-    <td>NoviTech</td>
-  </tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,100:0B3B8F&height=2" width="100%" alt="" />
-
-<h2 align="center">E D U C A T I O N</h2>
-
-<table>
-  <tr>
-    <th align="left">Qualification</th>
-    <th align="left">Institution</th>
-    <th align="left">Score</th>
-  </tr>
-  <tr>
-    <td>B.Tech, Artificial Intelligence and Data Science (graduating 2027)</td>
-    <td>St. Joseph's College of Engineering and Technology, Thanjavur</td>
-    <td>CGPA 7.77</td>
-  </tr>
-  <tr>
-    <td>Higher Secondary Education (HSC)</td>
-    <td>Government Higher Secondary School, Kattumavadi</td>
-    <td>74.33%</td>
-  </tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,100:0B3B8F&height=2" width="100%" alt="" />
-
-<h2 align="center">C O N T A C T</h2>
-
-<p align="center">
-  <a href="mailto:nawinprasath2023@gmail.com"><img src="https://img.shields.io/badge/EMAIL-nawinprasath2023%40gmail.com-0B3B8F?style=for-the-badge&labelColor=020617" alt="Email nawinprasath2023@gmail.com" /></a>
-  <a href="https://linkedin.com/in/nawin-prasath-s"><img src="https://img.shields.io/badge/LINKEDIN-nawin--prasath--s-0B3B8F?style=for-the-badge&labelColor=020617" alt="LinkedIn profile of Nawin Prasath S" /></a>
-  <a href="https://github.com/nawinprasath"><img src="https://img.shields.io/badge/GITHUB-nawinprasath-0B3B8F?style=for-the-badge&labelColor=020617" alt="GitHub profile nawinprasath" /></a>
-</p>
-
-<p align="center">Open to entry-level Data Engineer and AI &amp; ML Engineer opportunities.</p>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1500&color=22D3EE&center=true&vCenter=true&width=500&height=30&lines=Learn.;Build.;Improve.;Repeat." alt="Learn. Build. Improve. Repeat." />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:0B3B8F,100:020617&height=120&section=footer&animation=twinkling" width="100%" alt="" />
-
-<img src="https://komarev.com/ghpvc/?username=nawinprasath&label=Profile%20Views&color=0B3B8F&style=flat-square" alt="Profile views counter" />
-
-</div>
-ng=22D3EE&fire=3B82F6&currStreakLabel=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&border_radius=10" width="100%" alt="GitHub contribution streak for nawinprasath" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,100:0B3B8F&height=2" width="100%" alt="" />
