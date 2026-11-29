@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080812,40:2563EB,100:8B5CF6&height=240&section=header&text=Nawin%20Prasath%20S&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=Aspiring%20Data%20Engineer%20-%20AI%20and%20Data%20Science&descSize=18&descAlignY=58" width="100%" alt="Nawin Prasath S, Aspiring Data Engineer, AI and Data Science" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080812,40:2563EB,100:8B5CF6&height=240&section=header&text=Nawin%20Prasath%20S&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=Aspiring%20Data%20Engineer%20-%20AI%20and%20Data%20Science&descSize=18&descAlignY=58" width="100%" alt="Nawin Prasath S, Aspiring Data Engineer, AI and ML Engineer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=860&height=40&lines=Data+Engineer+%7C+AI+%26+Data+Science;Python+%7C+SQL+%7C+Pandas+%7C+Scikit-Learn;Engineering+Data.+Building+Intelligence.+Creating+Impact." alt="Animated headline: Data Engineer, AI and Data Science. Engineering Data. Building Intelligence. Creating Impact." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=860&height=40&lines=Data+Engineer+%7C+AI+%26+Data+Science;Python+%7C+SQL+%7C+Pandas+%7C+Scikit-Learn;Engineering+Data.+Building+Intelligence.+Creating+Impact." alt="Animated headline: Data Engineer, AI and ML Engineer Science. Engineering Data. Building Intelligence. Creating Impact." />
 
 <p>Final-year B.Tech student turning raw data into reliable systems and intelligent solutions.</p>
 
@@ -18,7 +18,7 @@
 
 I'm a final-year B.Tech student in Artificial Intelligence and Data Science from Tamil Nadu, India, building a career in **Data Engineering** with a strong interest in **AI and Machine Learning**.
 
-I work with Python, SQL, Pandas and Scikit-Learn, and I enjoy the part of data work that happens before a model: collecting, cleaning and shaping raw data into something reliable. I want to build data pipelines and intelligent systems, and I keep learning by building projects and earning certifications.
+I work with Python, SQL, Pandas and Scikit-Learn, Deep Learning,Machine Learning  and I enjoy the part of data work that happens before a model: collecting, cleaning and shaping raw data into something reliable. I want to build data pipelines and intelligent systems, and I keep learning by building projects and earning certifications.
 
 ```bash
 $ whoami
