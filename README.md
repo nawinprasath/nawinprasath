@@ -7,7 +7,7 @@
 <p>Final-year B.Tech student turning raw data into reliable systems and intelligent solutions.</p>
 
 <a href="https://linkedin.com/in/nawin-prasath-s"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-2563EB?style=for-the-badge&labelColor=080812" alt="Connect on LinkedIn" /></a>
-<a href="mailto:nawinprasath2023@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND%20MESSAGE-8B5CF6?style=for-the-badge&labelColor=080812" alt="Send an email" /></a>
+<a href="mailto:nawinprasath2005@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND%20MESSAGE-8B5CF6?style=for-the-badge&labelColor=080812" alt="Send an email" /></a>
 <img src="https://komarev.com/ghpvc/?username=nawinprasath&label=PROFILE%20VIEWS&color=8B5CF6&labelColor=101020&style=for-the-badge" alt="Profile views counter" />
 
 </div>
@@ -232,7 +232,7 @@ mindset:    Learn. Build. Improve. Repeat.
 <p align="center">
   <a href="https://github.com/nawinprasath"><img src="https://img.shields.io/badge/GITHUB-nawinprasath-8B5CF6?style=for-the-badge&labelColor=080812" alt="GitHub profile nawinprasath" /></a>
   <a href="https://linkedin.com/in/nawin-prasath-s"><img src="https://img.shields.io/badge/LINKEDIN-nawin--prasath--s-2563EB?style=for-the-badge&labelColor=080812" alt="LinkedIn profile of Nawin Prasath S" /></a>
-  <a href="mailto:nawinprasath2023@gmail.com"><img src="https://img.shields.io/badge/EMAIL-nawinprasath2023%40gmail.com-8B5CF6?style=for-the-badge&labelColor=080812" alt="Email nawinprasath2023@gmail.com" /></a>
+  <a href="mailto:nawinprasath2005@gmail.com"><img src="https://img.shields.io/badge/EMAIL-nawinprasath2005%40gmail.com-8B5CF6?style=for-the-badge&labelColor=080812" alt="Email nawinprasath2005@gmail.com" /></a>
 </p>
 
 <p align="center">Open to entry-level Data Engineer and AI &amp; ML Engineer opportunities.</p>
